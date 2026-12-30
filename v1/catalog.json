@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T17:50:45+00:00",
+  "brandName": "吖吖桌面造物",
+  "cursorSeries": "吖吖鼠标皮肤系列",
+  "xiaohongshuNickname": "吖吖",
+  "xiaohongshuProfile": "https://www.xiaohongshu.com/user/profile/6a2e45b7000000000f038c00",
+  "works": [
+    {
+      "id": "GaoJianLiGreyWolf",
+      "name": "高渐离-灰太狼",
+      "addedAt": "2026-12-30T11:26:45.987Z",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-299183d3e1d12b73131f39c2.png",
+      "thumbSha256": "299183d3e1d12b73131f39c22a6fba4679681bd93ff1662d3ecd40c35a0ac9f2"
+    },
+    {
+      "id": "AKeRedWolf",
+      "name": "阿轲-红太狼",
+      "addedAt": "2026-12-30T11:26:45.987Z",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-e2aaef2781815a38f878d7ba.png",
+      "thumbSha256": "e2aaef2781815a38f878d7ba8ed7561861cc8188140de78fb850c63ba8c87350"
+    },
+    {
+      "id": "ChangETibbie",
+      "name": "嫦娥-美羊羊",
+      "addedAt": "2026-12-30T11:26:45.987Z",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-7d14b6ebc8e40bd25bf1409e.png",
+      "thumbSha256": "7d14b6ebc8e40bd25bf1409e6f8f48c003875897cc7e663f72055986fef20672"
+    },
+    {
+      "id": "SunQuanPleasantGoat",
+      "name": "孙权-喜羊羊",
+      "addedAt": "2026-12-30T11:26:45.986Z",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-4d0c089f344dc0c17b7ba981.png",
+      "thumbSha256": "4d0c089f344dc0c17b7ba981c8797719e3a251061176d7f2385b41ea069c9c26"
+    },
+    {
+      "id": "DeskPetsSailorDuck",
+      "name": "萌宠系列 · 水手鸭",
+      "addedAt": "2026-12-27T21:01:50+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-34986149bf6fc661f6588a80.png",
+      "thumbSha256": "34986149bf6fc661f6588a80f4327835f5b0f793f02a5c8d82157a88e554f9a2"
+    },
+    {
+      "id": "DeskPetsDetectiveFerret",
+      "name": "萌宠系列 · 侦探雪貂",
+      "addedAt": "2026-12-27T21:01:49+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-2c003b9e2457a294478c47a7.png",
+      "thumbSha256": "2c003b9e2457a294478c47a72763f572e9026e8edd7d984cd0bb8af3e2b384cd"
+    },
+    {
+      "id": "DeskPetsPilotCorgi",
+      "name": "萌宠系列 · 飞行员柯基",
+      "addedAt": "2026-12-27T20:58:27+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-608f1eb564c64753dbec77fa.png",
+      "thumbSha256": "608f1eb564c64753dbec77fa1fe9867910d264355b3cdd0ebc1986a34b69a051"
+    },
+    {
+      "id": "DeskPetsArtistCalico",
+      "name": "萌宠系列 · 画家猫",
+      "addedAt": "2026-12-27T20:58:27+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-2594d1f81d7362ab52683187.png",
+      "thumbSha256": "2594d1f81d7362ab52683187b2e7dadfffa7bf9711b9a4490c11e7f340564855"
+    },
+    {
+      "id": "DeskPetsPostHamster",
+      "name": "萌宠系列 · 邮差仓鼠",
+      "addedAt": "2026-12-27T20:56:59+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-5243c4af108d285d9395015e.png",
+      "thumbSha256": "5243c4af108d285d9395015e51c852e4cebb859ec7bb0c2fa65b5705b71207e7"
+    },
+    {
+      "id": "DeskPetsBaristaDoxie",
+      "name": "萌宠系列 · 咖啡师狗",
+      "addedAt": "2026-12-27T20:56:59+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-40a17f3de5b5ec34dd9b249b.png",
+      "thumbSha256": "40a17f3de5b5ec34dd9b249b2285322f94f6dd1819e95d446089d0d70c61fd3b"
+    },
+    {
+      "id": "DeskPetsBakerBunny",
+      "name": "萌宠系列 · 面包师兔",
+      "addedAt": "2026-12-27T20:56:59+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-efe0642e379d21e88ff01bc5.png",
+      "thumbSha256": "efe0642e379d21e88ff01bc551847e82650eb52591f4b4050dc3fbbf6716acc0"
+    },
+    {
+      "id": "DeskPetsPrincessCat",
+      "name": "萌宠系列 · 公主猫",
+      "addedAt": "2026-12-27T20:45:29+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-43321eb9ff44413ed496d659.png",
+      "thumbSha256": "43321eb9ff44413ed496d6593855ae26093e7c06dd63ae54b14899025d808a57"
+    },
+    {
+      "id": "DeskPetsBuilderShiba",
+      "name": "萌宠系列 · 力工狗",
+      "addedAt": "2026-12-27T20:45:28+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-02ae46a6d4c9397661900713.png",
+      "thumbSha256": "02ae46a6d4c9397661900713b10ada2064505dadee6b48ac3e6687cec08f2567"
+    },
+    {
+      "id": "DeskPetsOfficeCat",
+      "name": "萌宠系列 · 上班猫",
+      "addedAt": "2026-12-27T20:45:28+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-fcf0d1e6343540f78501b54d.png",
+      "thumbSha256": "fcf0d1e6343540f78501b54d51b460ae6e94ef0a756120e7c02bf00c1052aca7"
+    },
+    {
+      "id": "AvengersIronMan",
+      "name": "复仇者联盟 · 钢铁侠",
+      "addedAt": "2026-12-27T19:11:15+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-0a56dae7401a3321c07122b2.png",
+      "thumbSha256": "0a56dae7401a3321c07122b2d1d6e224ce6cd6d91a67bacdb032b9e775ad627e"
+    },
+    {
+      "id": "AvengersWingedThor",
+      "name": "复仇者联盟 · 翼盔雷神",
+      "addedAt": "2026-12-27T15:13:03+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-58e60bf8c53109c1f3af7e8f.png",
+      "thumbSha256": "58e60bf8c53109c1f3af7e8f3ac69f0c4ac3b93486b941426477077df5c21b94"
+    },
+    {
+      "id": "AvengersBlackPanther",
+      "name": "复仇者联盟 · 黑豹",
+      "addedAt": "2026-12-27T15:11:02+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-1e3caf2beb743bf62c7a7714.png",
+      "thumbSha256": "1e3caf2beb743bf62c7a7714a689433e9007be6df859b9b3a490edd1e443cb73"
+    },
+    {
+      "id": "AvengersWanda",
+      "name": "复仇者联盟 · 绯红女巫",
+      "addedAt": "2026-12-27T15:11:01+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-34d808d6e5bbebeedf9d24be.png",
+      "thumbSha256": "34d808d6e5bbebeedf9d24be12da562a7f82fbe9e7a65282bdad97be22dc9a8f"
+    },
+    {
+      "id": "AvengersSpiderMan",
+      "name": "复仇者联盟 · 蜘蛛侠",
+      "addedAt": "2026-12-27T14:07:04+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-582c5e65b685916eaf5b4347.png",
+      "thumbSha256": "582c5e65b685916eaf5b4347d779a0594dcc69635be2c441e556ac741b7686ff"
+    },
+    {
+      "id": "AvengersDoctorStrange",
+      "name": "复仇者联盟 · 奇异博士",
+      "addedAt": "2026-12-27T14:02:55+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-97af8fdbf181bb185f663c76.png",
+      "thumbSha256": "97af8fdbf181bb185f663c767668c61678804c35780329af4484d04b97c10f6e"
+    },
+    {
+      "id": "AvengersHulk",
+      "name": "复仇者联盟 · 浩克",
+      "addedAt": "2026-12-27T13:50:27+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-e8c982d2babdfab51fb8d29c.png",
+      "thumbSha256": "e8c982d2babdfab51fb8d29c828ede09914af68f0aec6dd58be59b2a0f3fbe1a"
+    },
+    {
+      "id": "AvengersStrangeCat",
+      "name": "复仇者联盟 · 奇异博士猫",
+      "addedAt": "2026-12-27T01:12:47+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-379ab3522c86e46068a1f3df.png",
+      "thumbSha256": "379ab3522c86e46068a1f3dfebcbeee5b4dd2be1b723c741c7452a32b79f8769"
+    },
+    {
+      "id": "AvengersShangChi",
+      "name": "复仇者联盟 · 尚气",
+      "addedAt": "2026-12-27T00:56:47+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-bfbb1117bb11dd126fd0be0d.png",
+      "thumbSha256": "bfbb1117bb11dd126fd0be0d43872e8bc5d65c7e50338ae23f0741392cbf492a"
+    },
+    {
+      "id": "AvengersLoki",
+      "name": "复仇者联盟 · 洛基",
+      "addedAt": "2026-12-27T00:43:04+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-8e3966a5d820c65a01d8be3a.png",
+      "thumbSha256": "8e3966a5d820c65a01d8be3a9d50246fc18c21e667e0bb1e084e18dd6b664f51"
+    },
+    {
+      "id": "AvengersThor",
+      "name": "复仇者联盟 · 雷神",
+      "addedAt": "2026-12-26T22:08:57+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-0eb4a74f2aba384053ea8f2e.png",
+      "thumbSha256": "0eb4a74f2aba384053ea8f2e7c9717b07dfae290a691c4db51540a7156b075e1"
+    },
+    {
+      "id": "AvengersAntMan",
+      "name": "复仇者联盟 · 蚁人",
+      "addedAt": "2026-12-26T20:39:22+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-078ca3067b4ebf3b093319ba.png",
+      "thumbSha256": "078ca3067b4ebf3b093319ba11ea037b804c3f2b224d5f948bc3143f9f15f93b"
+    },
+    {
+      "id": "XMenCyclops",
+      "name": "X战警 · 镭射眼",
+      "addedAt": "2026-12-17T10:30:45+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-3d8f6cc23eaf1c764f3f06e7.png",
+      "thumbSha256": "3d8f6cc23eaf1c764f3f06e76ea1ea6815999f8429de7f446dd69b1cd3dceea7"
+    },
+    {
+      "id": "AvengersDoctorDoom",
+      "name": "复仇者联盟 · 毁灭博士",
+      "addedAt": "2026-12-15T20:30:53+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-3dff5521b20391835af72145.png",
+      "thumbSha256": "3dff5521b20391835af72145d4010a1b434a9cd8b7b65c7873385896d5bcb1b5"
+    },
+    {
+      "id": "QingzhiStarNight",
+      "name": "青稚 · 星夜上分",
+      "addedAt": "2026-12-13T23:09:28+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-acc5770bd28828f09b4143e6.png",
+      "thumbSha256": "acc5770bd28828f09b4143e61ec9b4290aea87174f5a86dba67a32b1611f6f9a"
+    },
+    {
+      "id": "BaiXiaochunStarNight",
+      "name": "白小纯 · 星夜陪练",
+      "addedAt": "2026-12-13T13:16:00+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-61b88f914b65f5f4c89da692.png",
+      "thumbSha256": "61b88f914b65f5f4c89da69231273512d6a055ada4051ba812686080adaf2408"
+    },
+    {
+      "id": "HamsterCheeseThief",
+      "name": "金丝熊 · 奶酪大盗",
+      "addedAt": "2026-12-13T11:29:18+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-56f03ad0fefe73dfe0d246bc.png",
+      "thumbSha256": "56f03ad0fefe73dfe0d246bc1a643fffbdd7ad47cd30d02824ec4c7d1eb99f97"
+    },
+    {
+      "id": "PeachOtter",
+      "name": "小海獭桃桃 · 蜜桃漂流",
+      "addedAt": "2026-12-12T15:15:37+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-2c68fcdb4d17814e39503e64.png",
+      "thumbSha256": "2c68fcdb4d17814e39503e648b1447bda10b014b93c3e492220776efea744269"
+    },
+    {
+      "id": "TuanliMintHug",
+      "name": "小熊猫团栗 · 薄荷抱抱",
+      "addedAt": "2026-12-12T10:30:38+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-5589a4f8e8634f8244767337.png",
+      "thumbSha256": "5589a4f8e8634f8244767337b79f113b3e61dd164d61d6c38a73885195dea937"
+    },
+    {
+      "id": "LumeiLuluOrangeDuo",
+      "name": "噜妹和噜噜 · 橘子双人日常",
+      "addedAt": "2026-12-09T15:39:04.358Z",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-746d792762f2d54b52cbbd40.png",
+      "thumbSha256": "746d792762f2d54b52cbbd40903d645fd16a1591475e87e294a58ca148ff75f9"
+    },
+    {
+      "id": "NaiwaChristmasPlog",
+      "name": "奶蛙 · 圣诞plog",
+      "addedAt": "2026-12-07T20:26:00+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-a4e85b9c71d43261989d0311.png",
+      "thumbSha256": "a4e85b9c71d43261989d0311514a8e47f71e385f1d360183f97b10b8735fea3b"
+    },
+    {
+      "id": "PeachCorgi",
+      "name": "柯基 · 蜜桃小短腿",
+      "addedAt": "2026-12-07T19:58:00+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-8a879bc0303a3fe275e3b4e2.png",
+      "thumbSha256": "8a879bc0303a3fe275e3b4e2e84d5b5c211fbdee6aed515c8fb68121bd87a01b"
+    },
+    {
+      "id": "BlueGoldMunchkinCat",
+      "name": "蓝金渐层 · 呆萌小团子",
+      "addedAt": "2026-12-07T19:36:00+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-1fc6b93dd529c47c512ad2ce.png",
+      "thumbSha256": "1fc6b93dd529c47c512ad2ce9bfe7801e19484126099aa39fcb3a1779a1cc1af"
+    },
+    {
+      "id": "LuluChristmasParty",
+      "name": "水豚噜噜 · 圣诞派对",
+      "addedAt": "2026-12-07T17:10:00+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-f890e5186db1b8a591bed243.png",
+      "thumbSha256": "f890e5186db1b8a591bed2432d2b920371a6b2ef6c73c932699845b1936a57f8"
+    },
+    {
+      "id": "ChristmasDiaochanCarol",
+      "name": "圣诞貂蝉 · 恋歌冬夜",
+      "addedAt": "2026-12-04T21:25:00+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-60667879c9544b229578978a.png",
+      "thumbSha256": "60667879c9544b229578978a6ce3544998a2547d62741f550fbf9059e0247c86"
+    },
+    {
+      "id": "NaiwaBigLaugh",
+      "name": "奶娃 · 魔性大笑",
+      "addedAt": "2026-12-02T11:25:00+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-8bccc2c5e8619422a6cfb884.png",
+      "thumbSha256": "8bccc2c5e8619422a6cfb88491de7ff17383de90cef1ecee5f8d77fde586bd35"
+    },
+    {
+      "id": "MaineCoonCool",
+      "name": "缅因猫 · 酷炫日常",
+      "addedAt": "2026-12-01T23:08:00+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-625e7a47ad24cdd8526bfebb.png",
+      "thumbSha256": "625e7a47ad24cdd8526bfebb5258418edecb1d8a637877c1797e3588095a189d"
+    },
+    {
+      "id": "RagdollTsundereCat",
+      "name": "布偶猫 · 傲娇小主",
+      "addedAt": "2026-12-01T16:30:00+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-ad4978a250afa85d6f16882a.png",
+      "thumbSha256": "ad4978a250afa85d6f16882a789e3274498ea9c4fbe98678275ae1c90067f575"
+    },
+    {
+      "id": "SamoyedCloudSmile",
+      "name": "萨摩耶 · 云朵笑脸",
+      "addedAt": "2026-11-30T22:45:00+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-ddc2952b650e4df09c591eed.png",
+      "thumbSha256": "ddc2952b650e4df09c591eeda28e81db9ec02e591ff3cddc2e486e2788a1ec4e"
+    },
+    {
+      "id": "DwarfRabbitFluffyDaily",
+      "name": "侏儒白兔 · 绒绒日常",
+      "addedAt": "2026-11-30T16:18:00+08:00",
+      "originalPet": true,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-52c236542fb2f3f49ca39f3d.png",
+      "thumbSha256": "52c236542fb2f3f49ca39f3d468872b1c8ee7696f63f1b5244d34631156f82fc"
+    },
+    {
+      "id": "ParaboyDogDiaryV2",
+      "name": "伞兵 · 小狗日记 2.0",
+      "addedAt": "2026-11-27T13:55:19+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-4c03877769768359b33b5a6e.png",
+      "thumbSha256": "4c03877769768359b33b5a6ea560535e6289691146da85a6b05b1e1312271ee3"
+    },
+    {
+      "id": "伞兵-小狗日记",
+      "name": "伞兵 · 小狗日记",
+      "addedAt": "2026-11-27T13:44:44+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-d2a3ae6798511ae1af141454.png",
+      "thumbSha256": "d2a3ae6798511ae1af141454e7a613d75e9e0dfc6bfc5b3eb091ffc1ee91432e"
+    },
+    {
+      "id": "LuluAfterRainWalk",
+      "name": "水豚噜噜 · 雨后散步",
+      "addedAt": "2026-11-25T16:53:20+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-62d8c69cd7016e3c59f1fa86.png",
+      "thumbSha256": "62d8c69cd7016e3c59f1fa86be5a411fcb2fdfed317544107805b61a9e7a1df8"
+    },
+    {
+      "id": "LuluTangerineSlowDays",
+      "name": "水豚噜噜 · 橘子慢生活",
+      "addedAt": "2026-11-25T16:47:44+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-34d202b47429a5799514cb16.png",
+      "thumbSha256": "34d202b47429a5799514cb16146081ed0aa88e904e0cf472f65bd29e42e7ae68"
+    },
+    {
+      "id": "CoastalDuoSunnyPartners",
+      "name": "海岸双人组 · 晴日搭档",
+      "addedAt": "2026-11-24T22:44:49+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-6522fae285a0c6048c2d5629.png",
+      "thumbSha256": "6522fae285a0c6048c2d56294f4920ca3fdb5fdb225f69d598ae9ef8680ab45b"
+    },
+    {
+      "id": "GTA6NeonEscape",
+      "name": "GTA6 · 霓虹逃逸",
+      "addedAt": "2026-11-24T21:02:27+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-1e7fd5ce149fa03936c3996f.png",
+      "thumbSha256": "1e7fd5ce149fa03936c3996ff4b595a2db54359de46ec53558ad13039437d468"
+    },
+    {
+      "id": "QingzhiGoldenSummitV2",
+      "name": "青稚 · 金色巅峰 2.0",
+      "addedAt": "2026-11-23T15:20:00+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-057a123a218554f6cd75364d.png",
+      "thumbSha256": "057a123a218554f6cd75364da1b989fa707056b4fe6060b63522ffe64ace2c16"
+    },
+    {
+      "id": "BaiXiaochunQingzhiUmbrellaV2",
+      "name": "白小纯 × 青稚 · 伞往你那边 2.0",
+      "addedAt": "2026-11-23T15:00:00+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-31094e50c5e79f0d4a9e2f99.png",
+      "thumbSha256": "31094e50c5e79f0d4a9e2f996c241ea7f8bc21b52f8ceef24fd5e21c037df287"
+    },
+    {
+      "id": "后会友期-换位思考-3.0",
+      "name": "后会友期 · 换位思考 3.0",
+      "addedAt": "2026-11-23T00:13:27+08:00",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-9b2fa87f8b8c0450c60b4d09.png",
+      "thumbSha256": "9b2fa87f8b8c0450c60b4d0943699bd01f0f7688497b2a53b6374b9dc3585305"
+    },
+    {
+      "id": "青稚-雨天随身记",
+      "name": "青稚 · 雨天随身记",
+      "addedAt": "2026-11-21T09:37:33Z",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-92208d2909d484642cd4ab4b.png",
+      "thumbSha256": "92208d2909d484642cd4ab4b6272f8da7fa2c75332a868ef6f79f644991ea1de"
+    },
+    {
+      "id": "白小纯和青稚-伞往你那边",
+      "name": "白小纯 × 青稚 · 伞往你那边",
+      "addedAt": "2026-11-21T06:49:45Z",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-31094e50c5e79f0d4a9e2f99.png",
+      "thumbSha256": "31094e50c5e79f0d4a9e2f996c241ea7f8bc21b52f8ceef24fd5e21c037df287"
+    },
+    {
+      "id": "白小纯-冬日陪伴",
+      "name": "白小纯 · 冬日陪伴",
+      "addedAt": "2026-11-21T03:35:42Z",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-a211ce56fd92a1b4f1746805.png",
+      "thumbSha256": "a211ce56fd92a1b4f17468058caf695d6f403707262fba55d4e1ffb9d1fe98bb"
+    },
+    {
+      "id": "荷伞水豚-卡皮巴拉",
+      "name": "荷伞水豚 · 卡皮巴拉",
+      "addedAt": "2026-11-18T14:05:27Z",
+      "originalPet": false,
+      "postUrl": "https://xhslink.cn/o/2lVcVLDSjQh",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-0642ff8837c29afbe617589b.png",
+      "thumbSha256": "0642ff8837c29afbe617589b327085634efcb55605f28b63af28f0da97d3e5f1"
+    },
+    {
+      "id": "厉娜-放学后",
+      "name": "厉娜 · 放学后",
+      "addedAt": "2026-11-18T14:05:27Z",
+      "originalPet": false,
+      "postUrl": "https://xhslink.cn/o/2Ks1eT4Uvae",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-fe0ce43d33e66f30d4e9d50a.png",
+      "thumbSha256": "fe0ce43d33e66f30d4e9d50aa4ba617c0dccea94200e710f651c6b2c0c579295"
+    },
+    {
+      "id": "后会友期-厉娜和许飞",
+      "name": "后会友期 · 许飞 × 厉娜",
+      "addedAt": "2026-11-18T14:05:27Z",
+      "originalPet": false,
+      "postUrl": "https://xhslink.cn/o/31IAIadybdM",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-3b382855918c53388e55a46a.png",
+      "thumbSha256": "3b382855918c53388e55a46a5279b93e42a1f447a15d55881ff052d882ecc290"
+    },
+    {
+      "id": "小八-蓝莓野餐",
+      "name": "小八 · 蓝莓野餐",
+      "addedAt": "2026-11-18T14:05:27Z",
+      "originalPet": false,
+      "postUrl": "",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-d17c61b3305d69428388ddd2.png",
+      "thumbSha256": "d17c61b3305d69428388ddd2cee761c7c513f8eb1b0bf98e9686641bbd8311e0"
+    },
+    {
+      "id": "白小纯-小狗日记",
+      "name": "白小纯 · 小狗日记",
+      "addedAt": "2026-11-18T14:05:27Z",
+      "originalPet": false,
+      "postUrl": "https://xhslink.cn/o/2h7ew9fCFiV",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-93f4c5917de4e91247fa83ea.png",
+      "thumbSha256": "93f4c5917de4e91247fa83ea565dcf8f0bb2a90cdbbd1fcadf4add9a177bb116"
+    },
+    {
+      "id": "白小纯-电竞日常",
+      "name": "白小纯 · 电竞日常",
+      "addedAt": "2026-11-18T14:05:27Z",
+      "originalPet": false,
+      "postUrl": "https://xhslink.cn/o/A8UTIplbN7K",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-0800178528370fc604a6f191.png",
+      "thumbSha256": "0800178528370fc604a6f1915dcbbaa3a889f4d51e2d44adb797b472f56e5583"
+    },
+    {
+      "id": "白小纯和33-双排搭档",
+      "name": "白小纯 × 33 · 双排搭档",
+      "addedAt": "2026-11-18T14:05:27Z",
+      "originalPet": false,
+      "postUrl": "https://xhslink.cn/o/6LqZ0U4GEez",
+      "thumbUrl": "https://raw.githubusercontent.com/xiaoxiaoya1225/yaya-deskcraft-updates/main/v1/thumbs/t-4301eb27f5f392ab322ccaa2.png",
+      "thumbSha256": "4301eb27f5f392ab322ccaa282549aada779dfb5e8c601f36510b8e7dba84a06"
+    }
+  ]
+}
